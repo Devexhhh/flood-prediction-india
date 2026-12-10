@@ -32,7 +32,7 @@ export function Topbar({
         <div className="flex items-center gap-2 text-sm text-muted-foreground">
           <Logo className="lg:hidden" />
           <a href="#/" className="hidden transition-colors hover:text-foreground lg:inline">
-            RiverWatch
+            HydroSentinel
           </a>
           <span aria-hidden="true" className="hidden lg:inline">/</span>
           <strong className="hidden font-medium text-foreground lg:inline">{PAGE_META[page].title}</strong>
