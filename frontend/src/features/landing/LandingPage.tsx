@@ -15,7 +15,7 @@ import {
 } from "../../components/magicui";
 import { Card } from "../../components/ui/card";
 import { LinkButton } from "../../components/ui/button";
-import { Logo, LogoMark } from "../../components/ui/logo";
+import { Logo } from "../../components/ui/logo";
 import { ThemeToggle } from "../../components/ui/theme-toggle";
 import { pageHref } from "../../hooks/useHashRoute";
 import { FEATURES, MODEL_RESULTS, PIPELINE, SPLITS } from "./content";
@@ -73,13 +73,6 @@ export function LandingPage() {
         <section className="relative px-6 pt-24 pb-20">
           <AnimatedGridPattern className="mask-radial" numSquares={16} />
           <div className="relative mx-auto flex max-w-3xl flex-col items-center gap-6 text-center">
-            <BlurFade inView={false} className="relative">
-              <span
-                aria-hidden="true"
-                className="absolute inset-2 -z-10 rounded-[28px] bg-[linear-gradient(135deg,#2f8cff,#ff7a1a)] opacity-40 blur-2xl dark:opacity-50"
-              />
-              <LogoMark className="size-[88px] drop-shadow-xl" />
-            </BlurFade>
             <BlurFade inView={false}>
               <a
                 href="#models"
